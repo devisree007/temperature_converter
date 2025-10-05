@@ -1,0 +1,5 @@
+body { font-family: Arial; display:flex; justify-content:center; align-items:center; height:100vh; background:#74b9ff; }
+.container { background:white; padding:30px; border-radius:15px; text-align:center; }
+input, select, button { padding:10px; margin:10px; border-radius:5px; border:1px solid #ccc; }
+button { background:#0984e3; color:white; cursor:pointer; }
+button:hover { background:#74b9ff; }
